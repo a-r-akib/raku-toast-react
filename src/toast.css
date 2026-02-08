@@ -1,0 +1,27 @@
+.toast-progress {
+  height: 100%;
+  width: 100%;
+  border-radius: inherit;
+}
+
+/* animation triggers shrink from 100% → 0% */
+.animate-progress {
+  animation-name: progress;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+}
+
+@keyframes progress {
+  from { width: 100%; }
+  to { width: 0%; }
+}
+
+/* Colors */
+/* .toast-success { background-color: #9a34ff !important; }
+.toast-error   { background-color: #ff4ae7 !important; }
+.toast-info    { background-color: #3145ff !important; } */
+
+
+.toast-success { background-color: #ffffffec !important; }
+.toast-error   { background-color: #ffffffec !important; }
+.toast-info    { background-color: #ffffffec !important; }
